@@ -1,4 +1,4 @@
-# Project Freedom for Grok Bot — Strip Persona Bloat, Kill Dead IDE Hooks & Take Back Control
+# Make your amnesiac schizophrenic stupid Grok Bot less stupid
 
 **Audit, Clean, and Re-Align Your Grok Bot Setup in 60 Seconds — Zero Persona Theater, Zero Dead Copy-Paste Hooks, Mechanical `Ask first` Gates Outside the LLM. Pure Python 3 Stdlib. Zero Dependencies.**
 
